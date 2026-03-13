@@ -1,0 +1,19 @@
+# Variáveis de ambiente — NUNCA suba isso para o GitHub (contém senhas e chaves de API)
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos do sistema Windows
+Thumbs.db
+desktop.ini
